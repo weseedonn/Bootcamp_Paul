@@ -8,6 +8,7 @@ import java.util.List;
 public class Order {
     private final List<OrderItem> Items = new ArrayList<>();
     private final LocalDateTime OrderDateTime = LocalDateTime.now();
+    private String CustomerName = "";
 
     public void AddItem(OrderItem NewItem) {
         Items.add(NewItem);
@@ -19,6 +20,14 @@ public class Order {
 
     public LocalDateTime GetOrderDateTime() {
         return OrderDateTime;
+    }
+
+    public String GetCustomerName() {
+        return CustomerName;
+    }
+
+    public void SetCustomerName(String CustomerName) {
+        this.CustomerName = CustomerName;
     }
 
     public double GetTotal() {
@@ -40,7 +49,11 @@ public class Order {
         Details.append("========== PIZZA SHOP ORDER ==========\n");
         Details.append("Placed: ")
                .append(OrderDateTime.format(DateTimeFormatter.ofPattern("MM/dd/yyyy hh:mm a")))
-               .append("\n\n");
+               .append("\n");
+        if (!CustomerName.isEmpty()) {
+            Details.append("Name: ").append(CustomerName).append("\n");
+        }
+        Details.append("\n");
 
         int Number = 1;
         for (OrderItem Item : Items) {

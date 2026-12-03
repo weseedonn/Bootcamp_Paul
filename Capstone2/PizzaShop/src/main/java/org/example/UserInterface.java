@@ -171,6 +171,8 @@ public class UserInterface {
             return false;
         }
 
+        CurrentOrder.SetCustomerName(ReadName("\nName for the order: "));
+
         System.out.println("\n" + CurrentOrder.GetOrderDetails());
         System.out.println("1) Confirm");
         System.out.println("0) Cancel");
@@ -225,6 +227,17 @@ public class UserInterface {
                 // fall through to the message below
             }
             System.out.println("Please enter a number from " + Min + " to " + Max + ".");
+        }
+    }
+
+    private String ReadName(String Prompt) {
+        while (true) {
+            System.out.print(Prompt);
+            String Line = Input.nextLine().trim();
+            if (!Line.isEmpty()) {
+                return Line;
+            }
+            System.out.println("Please enter a name for the order.");
         }
     }
 
