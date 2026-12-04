@@ -1,0 +1,11 @@
+========== PIZZA SHOP ORDER ==========
+Placed: 12/03/2026 01:34 AM
+
+1) Medium 12" Thin crust pizza (stuffed crust)        $ 15.50
+      Toppings: Pepperoni, Ricotta
+      Sauces: Marinara
+2) Medium 12" Regular crust pizza                     $ 21.00
+      Toppings: Pepperoni, Sausage, Bacon, Goat Cheese, Mozzarella, Pineapple
+      Sauces: Marinara
+
+TOTAL: $36.50
