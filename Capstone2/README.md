@@ -14,6 +14,3 @@ A command-line point-of-sale app for PIZZA-licious, a custom pizza shop. A custo
 1. Clone the repo and open the `PizzaShop` folder (inside `Capstone2`) in IntelliJ IDEA (JDK 17 or newer).
 2. Run `Main` (`PizzaShop/src/main/java/org/example/Main.java`).
 3. Follow the menus in the console.
-
-## Class diagram
-![UML class diagram](docs/PIZZA-SHOP-UML.png)
